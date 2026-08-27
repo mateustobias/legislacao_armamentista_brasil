@@ -35,4 +35,3 @@ BRASIL. **Base histórica da legislação sobre armas de fogo no Brasil**. Vers�
 ## Licença
 
 Metadados e análises: CC BY 4.0, salvo indicação posterior. Textos normativos oficiais seguem o regime jurídico aplicável e não são reproduzidos integralmente nesta entrega.
-
